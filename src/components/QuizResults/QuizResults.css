@@ -1,0 +1,23 @@
+.quiz-results {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin: 15px 0;
+}
+
+.quiz-results h3 {
+    margin-bottom: 10px;
+    color: #1F2937;
+}
+
+.quiz-results .score {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2563EB;
+}
+
+.quiz-results .details {
+    font-size: 0.9rem;
+    color: #6B7280;
+}

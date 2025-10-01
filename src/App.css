@@ -1,0 +1,105 @@
+/* App.css - Global styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #F3F4F6; /* Light gray background */
+    color: #111827; /* Dark text */
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar + Main content layout */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    margin-top: 65px;   /* Same as header height */
+    padding: 20px;
+
+}
+
+/* Section spacing */
+.section {
+    margin-bottom: 30px;
+}
+
+/* Grid for Course Cards & Recommendations */
+.cards-grid {
+    display: flex;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .app {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    .main-content {
+        padding: 15px 20px;
+    }
+}
+
+@media (max-width: 640px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-user {
+        margin-top: 10px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Scrollbar styling for main content */
+.main-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.main-content::-webkit-scrollbar-track {
+    background: #F3F4F6;
+}
+
+.main-content::-webkit-scrollbar-thumb {
+    background-color: #9CA3AF;
+    border-radius: 4px;
+}
+
+/* Button global styling */
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    background-color: #2563EB;
+    color: white;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+    background-color: #1D4ED8;
+}

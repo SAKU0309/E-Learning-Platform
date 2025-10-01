@@ -1,0 +1,30 @@
+.recommendations {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.recommendation-card {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    width: 220px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.recommendation-card:hover {
+    transform: translateY(-5px);
+}
+
+.recommendation-card h4 {
+    font-size: 1rem;
+    color: #1F2937;
+}
+
+.recommendation-card p {
+    font-size: 0.85rem;
+    color: #6B7280;
+    margin-bottom: 10px;
+}

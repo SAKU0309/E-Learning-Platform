@@ -1,0 +1,38 @@
+.header {
+    position: fixed;                  /* Stick at the top */
+    top: 0;
+    right: 0;
+    width: 83%;                      /* Full width */
+    height: 65px;                     /* Set fixed height */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    background-color: #1E3A8A;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 1000;                    /* Keep above sidebar */
+}
+
+.header-logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.header-user {
+    display: flex;
+    align-items: center;
+}
+
+.header-user img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.header-user span {
+    font-weight: 500;
+}

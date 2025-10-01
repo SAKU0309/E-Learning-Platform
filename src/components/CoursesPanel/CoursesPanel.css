@@ -1,0 +1,25 @@
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background-color: #111827;
+    color: #fff;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-item {
+    padding: 15px 20px;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.2s ease-in-out;
+}
+
+.sidebar-item:hover {
+    background-color: #1F2937;
+}
+
+.sidebar-item.active {
+    background-color: #2563EB;
+}
